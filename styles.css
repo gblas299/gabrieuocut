@@ -740,3 +740,23 @@ h1 em, h2 em { color: var(--accent); font-style: normal; }
 .feature-card, .step-card {
   transition: transform .28s cubic-bezier(.2,.75,.2,1), border-color .25s ease, box-shadow .28s ease, background .25s ease;
 }
+
+/* Planos */
+.plans { background: #1a1c20; border-top: 1px solid rgba(255,255,255,.04); }
+.plans-head { max-width: 640px; }
+.plans-head h2 { margin: 21px 0 16px; }
+.plans-head p { color: var(--muted); font-size: 13px; }
+.plans-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 48px; max-width: 820px; }
+.plan { display: flex; flex-direction: column; gap: 14px; padding: 32px; border: 1px solid rgba(255,255,255,.12); border-radius: 18px; background: #202329; }
+.plan-pro { border-color: rgba(255,197,61,.45); box-shadow: 0 0 40px rgba(255,197,61,.07); }
+.plan-price { font-size: 38px; font-weight: 720; letter-spacing: -.03em; color: #f2f3f5; }
+.plan-price small { font-size: 14px; font-weight: 500; color: var(--muted); }
+.plan-alt { margin-top: -8px; color: var(--muted); font-size: 12px; }
+.plan ul { list-style: none; margin: 6px 0 14px; padding: 0; display: grid; gap: 10px; color: #cfd2d7; font-size: 13px; }
+.plan li:before { content: "✓"; margin-right: 10px; color: var(--accent); }
+.plan .button { align-self: flex-start; margin-top: auto; }
+.plans-note { margin-top: 28px; color: var(--muted); font-size: 12px; }
+@media (max-width: 720px) { .plans-grid { grid-template-columns: 1fr; } }
+
+.plan-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+.plan-actions .button { margin-top: 0; }
