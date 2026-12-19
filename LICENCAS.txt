@@ -1,0 +1,32 @@
+Baixai - avisos de licenca dos componentes
+
+O Baixai usa os programas e modelos abaixo. Cada um mantem a sua licenca.
+
+FFmpeg 6.1.1 (build "essentials" de www.gyan.dev) - GPL v3
+  Usado como programa separado (ffmpeg.exe, ffprobe.exe) para converter video e audio.
+  Texto da licenca: https://www.gnu.org/licenses/gpl-3.0.txt
+  Codigo-fonte e build: https://ffmpeg.org/download.html  e  https://www.gyan.dev/ffmpeg/builds/
+
+yt-dlp - Unlicense (dominio publico)
+  https://github.com/yt-dlp/yt-dlp
+
+Deno - MIT
+  https://github.com/denoland/deno
+
+faster-whisper (MIT) e CTranslate2 (MIT); modelos de voz Whisper da OpenAI (MIT)
+  https://github.com/SYSTRAN/faster-whisper
+
+llama.cpp (llama-server) - MIT
+  Baixado na primeira abertura. Copyright (c) 2023-2024 The ggml authors.
+  https://github.com/ggml-org/llama.cpp
+
+Gemma 4 E4B (modelo de IA, versao GGUF da Unsloth) - Apache 2.0
+  Baixado na primeira abertura. Copyright Google.
+  https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF
+
+YuNet (detector de rosto) - MIT, e OpenCV - Apache 2.0
+  https://github.com/opencv/opencv_zoo  e  https://opencv.org
+
+PySide6 / Qt - LGPL v3
+  https://www.qt.io/qt-for-python
+curl_cffi e curl-impersonate - MIT
