@@ -12,10 +12,16 @@
   <title>GabrieuoCut — Do vídeo longo ao Reels pronto</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="natal.css">
+  <script src="natal.js"></script>
   <script src="script.js" defer></script>
 </head>
 <body>
   <div class="site-noise" aria-hidden="true"></div>
+  <div class="natal-faixa" data-natal>
+    <span>Natal GabrieuoCut: 1º mês do Pro por</span> <strong>R$ 10,99</strong>
+    <span>Depois, R$ 29,90 por mês. Até 31/12. <a href="#planos">Ver a oferta</a></span>
+  </div>
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="GabrieuoCut, início">
@@ -49,6 +55,9 @@
   <main>
     <section class="hero section-pad">
       <div class="hero-glow" aria-hidden="true"></div>
+      <canvas class="natal-neve" data-natal aria-hidden="true"></canvas>
+      <svg class="natal-luzes" data-natal viewBox="0 0 1920 74" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path d="M0 8L20 17L40 25L60 32L80 37L100 41L120 42L140 41L160 37L180 32L200 25L220 17L240 8L260 17L280 25L300 32L320 37L340 41L360 42L380 41L400 37L420 32L440 25L460 17L480 8L500 17L520 25L540 32L560 37L580 41L600 42L620 41L640 37L660 32L680 25L700 17L720 8L740 17L760 25L780 32L800 37L820 41L840 42L860 41L880 37L900 32L920 25L940 17L960 8L980 17L1000 25L1020 32L1040 37L1060 41L1080 42L1100 41L1120 37L1140 32L1160 25L1180 17L1200 8L1220 17L1240 25L1260 32L1280 37L1300 41L1320 42L1340 41L1360 37L1380 32L1400 25L1420 17L1440 8L1460 17L1480 25L1500 32L1520 37L1540 41L1560 42L1580 41L1600 37L1620 32L1640 25L1660 17L1680 8L1700 17L1720 25L1740 32L1760 37L1780 41L1800 42L1820 41L1840 37L1860 32L1880 25L1900 17L1920 8" fill="none" stroke="#06180f" stroke-width="3"/><circle cx="30" cy="33" r="7" fill="#ff4b3e"/><circle cx="90" cy="51" r="7" fill="#ffd166"/><circle cx="150" cy="51" r="7" fill="#3ddc84"/><circle cx="210" cy="33" r="7" fill="#4cc3ff"/><circle cx="270" cy="33" r="7" fill="#ff7bd0"/><circle cx="330" cy="51" r="7" fill="#ff4b3e"/><circle cx="390" cy="51" r="7" fill="#ffd166"/><circle cx="450" cy="33" r="7" fill="#3ddc84"/><circle cx="510" cy="33" r="7" fill="#4cc3ff"/><circle cx="570" cy="51" r="7" fill="#ff7bd0"/><circle cx="630" cy="51" r="7" fill="#ff4b3e"/><circle cx="690" cy="33" r="7" fill="#ffd166"/><circle cx="750" cy="33" r="7" fill="#3ddc84"/><circle cx="810" cy="51" r="7" fill="#4cc3ff"/><circle cx="870" cy="51" r="7" fill="#ff7bd0"/><circle cx="930" cy="33" r="7" fill="#ff4b3e"/><circle cx="990" cy="33" r="7" fill="#ffd166"/><circle cx="1050" cy="51" r="7" fill="#3ddc84"/><circle cx="1110" cy="51" r="7" fill="#4cc3ff"/><circle cx="1170" cy="33" r="7" fill="#ff7bd0"/><circle cx="1230" cy="33" r="7" fill="#ff4b3e"/><circle cx="1290" cy="51" r="7" fill="#ffd166"/><circle cx="1350" cy="51" r="7" fill="#3ddc84"/><circle cx="1410" cy="33" r="7" fill="#4cc3ff"/><circle cx="1470" cy="33" r="7" fill="#ff7bd0"/><circle cx="1530" cy="51" r="7" fill="#ff4b3e"/><circle cx="1590" cy="51" r="7" fill="#ffd166"/><circle cx="1650" cy="33" r="7" fill="#3ddc84"/><circle cx="1710" cy="33" r="7" fill="#4cc3ff"/><circle cx="1770" cy="51" r="7" fill="#ff7bd0"/><circle cx="1830" cy="51" r="7" fill="#ff4b3e"/><circle cx="1890" cy="33" r="7" fill="#ffd166"/></svg>
+      <div class="natal-chao" data-natal aria-hidden="true"><svg viewBox="0 0 1440 130" preserveAspectRatio="none"><path d="M0 60Q300 0 640 52T1440 30V130H0Z" fill="#cfdced"/><path d="M0 92Q380 40 760 88T1440 70V130H0Z" fill="#fff"/></svg><img src="assets/natal-presentes.webp" alt=""></div>
       <div class="container hero-grid">
         <div class="hero-copy reveal">
           <div class="eyebrow"><span class="eyebrow-dot"></span> GABRIEUOCUT 1.1 <span class="eyebrow-divider">/</span> PLANO GRÁTIS PARA WINDOWS</div>
@@ -69,9 +78,14 @@
             <i></i>
             <span>MP4 · SRT · título</span>
           </div>
+          <button class="natal-ver" data-natal type="button">
+            <img src="assets/natal-capa.jpg" alt="">
+            <span><b>Ver o vídeo de Natal</b><small>43 segundos, com som</small></span>
+          </button>
         </div>
 
         <div class="hero-visual reveal reveal-delay" aria-label="Prévia ilustrativa do fluxo de edição no GabrieuoCut">
+          <img class="natal-noel" data-natal src="assets/natal-noel.webp" alt="">
           <div class="visual-topline">
             <div class="window-dots"><b></b><b></b><b></b></div>
             <span>SEU FLUXO DE CRIAÇÃO</span>
@@ -377,20 +391,22 @@
             <ul>
               <li>3 Reels por dia</li>
               <li>Marca d'água GabrieuoCut</li>
-              <li>IA local, sem internet depois da instalação</li>
+              <li>IA local: seus vídeos não saem do PC</li>
             </ul>
             <a class="button button-ghost" href="https://github.com/gblas299/gabrieuocut/releases/latest/download/Instalar-GabrieuoCut.exe" download>Baixar grátis</a>
           </article>
           <article class="plan plan-pro">
             <div class="mini-label">PRO</div>
-            <div class="plan-price">R$ 29,90 <small>/mês</small></div>
+            <div class="plan-price" data-normal>R$ 29,90 <small>/mês</small></div>
+            <div class="natal-preco" data-natal>R$ 10,99 <small>no 1º mês</small></div>
+            <div class="natal-depois" data-natal>Depois, R$ 29,90 por mês. Assine até 31/12.</div>
             <div class="plan-alt">ou R$ 249 por ano (cerca de R$ 21 por mês)</div>
             <ul>
               <li>Reels ilimitados</li>
               <li>Sem marca d'água</li>
               <li>Atualizações incluídas</li>
             </ul>
-            <div class="plan-actions"><a class="button button-primary" href="https://pay.kiwify.com.br/dexzFfz" rel="noopener">Assinar mensal <span class="button-arrow">↗</span></a>
+            <div class="plan-actions"><a class="button button-primary" href="https://pay.kiwify.com.br/dexzFfz" data-cupom rel="noopener"><span data-normal>Assinar mensal</span><span data-natal>Começar por R$ 10,99</span> <span class="button-arrow">↗</span></a>
             <a class="button button-ghost" href="https://pay.kiwify.com.br/Uej5mjG" rel="noopener">Assinar anual</a></div>
           </article>
         </div>
@@ -473,5 +489,19 @@
       <span>USE E BAIXE APENAS CONTEÚDOS QUE VOCÊ TEM DIREITO DE UTILIZAR.</span>
     </div>
   </footer>
+  <dialog class="natal-filme" data-natal aria-label="Vídeo de Natal do GabrieuoCut">
+    <div class="natal-tela">
+      <video src="assets/natal.mp4" poster="assets/natal-capa.jpg" preload="none" playsinline muted></video>
+      <button class="natal-som" type="button">Ligar o som</button>
+    </div>
+    <div class="natal-lado">
+      <h2>1º mês do Pro no preço de Natal</h2>
+      <div class="natal-preco">R$ 10,99</div>
+      <p>Depois, R$ 29,90 por mês. Oferta até 31/12.</p>
+      <a class="button button-primary" href="https://pay.kiwify.com.br/dexzFfz" data-cupom rel="noopener">Começar por R$ 10,99</a>
+      <a class="button button-ghost" href="https://github.com/gblas299/gabrieuocut/releases/latest/download/Instalar-GabrieuoCut.exe" download>Testar grátis no Windows</a>
+      <button class="natal-pular" type="button" data-fecha autofocus>Pular e entrar no site</button>
+    </div>
+  </dialog>
 </body>
 </html>

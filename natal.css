@@ -1,0 +1,87 @@
+/* Promoção de Natal. Tudo só aparece com html.natal, que o natal.js liga até 31/12/2026 e desliga sozinho depois. */
+@font-face { font-family: "Titan One"; src: url("assets/TitanOne-Regular.ttf"); font-display: swap; }
+[data-natal] { display: none !important; }
+.natal [data-natal] { display: revert !important; }
+.natal [data-normal] { display: none !important; }
+.natal { --vermelho: #c8162d; --verde: #0c3024; --creme: #fff6e6; }
+
+.natal .natal-faixa { position: relative; z-index: 51; display: flex !important; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 18px; padding: 11px 20px; background: repeating-linear-gradient(45deg, #cf1a31 0 26px, #b80f26 26px 52px); color: var(--creme); font-size: 14px; font-weight: 650; text-align: center; }
+.natal-faixa strong { font-family: "Titan One", var(--font); font-weight: 400; font-size: 18px; color: #ffd86b; }
+.natal-faixa a { text-decoration: underline; text-underline-offset: 3px; }
+
+.natal .hero { background: radial-gradient(ellipse at 76% 40%, #1c6b51 0, transparent 52%), linear-gradient(180deg, #0c3024, #0f2b22 62%, #17191d); padding-top: 112px; padding-bottom: 190px; }
+.natal .hero-glow { background: radial-gradient(circle, rgba(255,216,107,.16), transparent 69%); }
+.natal .hero-lead { color: #cfe0d8; }
+.natal .hero-proof, .natal .hero .eyebrow { color: #b5cdc2; }
+.natal .hero-bottom { display: none; }
+.natal-luzes { position: absolute; top: 0; left: 0; width: 100%; height: 74px; z-index: 2; pointer-events: none; }
+.natal-luzes circle { animation: natal-pisca 2.4s ease-in-out infinite alternate; }
+.natal-luzes circle:nth-of-type(2n) { animation-delay: -1.2s; }
+.natal-luzes circle:nth-of-type(3n) { animation-delay: -.6s; }
+@keyframes natal-pisca { from { opacity: .45; } to { opacity: 1; } }
+.natal-neve { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+.natal-chao { position: absolute; left: 0; right: 0; bottom: -2px; height: 130px; pointer-events: none; }
+.natal-chao svg { position: absolute; bottom: 0; width: 100%; height: 100%; }
+.natal-chao img { position: absolute; bottom: 22px; left: max(20px, calc(50% - 590px)); width: 270px; height: 120px; object-fit: cover; object-position: 50% 60%; }
+.natal .hero-visual { margin-top: 120px; transform: none; }
+.natal-noel { position: absolute; right: 34px; bottom: calc(100% - 14px); width: 210px; height: 178px; object-fit: cover; object-position: top; z-index: -1; }
+
+.natal-ver { align-items: center; gap: 15px; margin-top: 30px; padding: 0; border: 0; background: none; color: var(--creme); text-align: left; cursor: pointer; }
+.natal .natal-ver { display: inline-flex !important; }
+.natal-ver img { width: 58px; height: 80px; object-fit: cover; border-radius: 9px; border: 3px solid #ffd35c; transition: transform .2s ease; }
+.natal-ver:hover img { transform: rotate(-3deg) scale(1.05); }
+.natal-ver b { display: block; font-size: 15px; }
+.natal-ver small { color: #b5cdc2; font-size: 13px; }
+
+.natal .plans { position: relative; background: linear-gradient(180deg, #7d0d1d, #a51226); }
+.natal .plans-head p, .natal .plans-note { color: #ffdcd5; }
+.natal .plans .eyebrow { color: #ffdcd5; }
+.natal .plans h2 em { color: #ffd86b; }
+.natal .plan { background: #0c3024; border-color: rgba(255,255,255,.14); }
+.natal .plan-pro { border: 3px solid #ffd35c; }
+.natal .plan-alt, .natal .plan-price small { color: #b5cdc2; }
+.natal-preco { font-family: "Titan One", var(--font); font-size: 60px; line-height: 1; color: #ffd86b; }
+.natal-preco small { font-family: var(--font); font-size: 15px; font-weight: 650; color: var(--creme); }
+.natal-depois { margin-top: -4px; color: var(--creme); font-size: 14px; }
+
+.natal-filme { width: min(900px, calc(100vw - 28px)); max-width: none; max-height: calc(100dvh - 20px); padding: 0; border: 0; border-radius: 26px; overflow: hidden; background: #0c3024; color: var(--creme); }
+.natal-filme:not([open]) { display: none !important; }
+.natal .natal-filme[open] { display: grid !important; grid-template-columns: auto 1fr; animation: natal-abre .45s cubic-bezier(.2,1.2,.4,1); }
+.natal-filme::backdrop { background: rgba(5,18,13,.84); }
+@keyframes natal-abre { from { transform: scale(.88); opacity: 0; } }
+.natal-tela { position: relative; background: #000; }
+.natal-tela video { display: block; height: min(680px, calc(100dvh - 20px)); aspect-ratio: 9/16; object-fit: cover; cursor: pointer; }
+.natal-som { position: absolute; left: 50%; top: 14px; transform: translateX(-50%); min-height: 44px; padding: 0 20px; border: 0; border-radius: 22px; background: var(--creme); color: #21130b; font-size: 14px; font-weight: 750; white-space: nowrap; cursor: pointer; }
+.natal-lado { display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 44px 40px; background: repeating-linear-gradient(45deg, #cf1a31 0 44px, #bd1129 44px 88px); }
+.natal-lado h2 { font-family: "Titan One", var(--font); font-weight: 400; font-size: 32px; line-height: 1.08; letter-spacing: 0; }
+.natal-lado .natal-preco { font-size: 74px; }
+.natal-lado p { margin: 0 0 8px; font-size: 15px; }
+.natal-lado .button { min-height: 50px; padding: 0 20px; font-size: 14px; }
+.natal-lado .button-ghost { border-color: rgba(255,255,255,.55); background: rgba(0,0,0,.14); }
+.natal-pular { align-self: center; min-height: 44px; padding: 0 14px; border: 0; background: none; color: var(--creme); font-size: 14px; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+
+@media (max-width: 900px) { .natal .hero-visual { margin-top: 130px; } }
+@media (max-width: 680px) {
+  .natal-faixa { font-size: 13px; }
+  .natal .hero { padding-top: 92px; padding-bottom: 150px; }
+  .natal-noel { width: 170px; height: 146px; right: 20px; }
+  .natal-chao { height: 100px; }
+  .natal-chao img { width: 200px; height: 90px; }
+  .natal .natal-filme[open] { grid-template-columns: 1fr; width: min(400px, calc(100vw - 20px)); overflow-y: auto; }
+  .natal-tela { display: flex; justify-content: center; }
+  .natal-tela video { height: min(calc(100dvh - 250px), 640px); }
+  .natal-lado { gap: 8px; padding: 14px 18px 8px; }
+  .natal-lado h2, .natal-lado .button-ghost { display: none; }
+  .natal-lado .natal-preco { font-size: 42px; }
+  .natal-lado p { font-size: 13px; margin: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .natal-luzes circle, .natal .natal-filme[open] { animation: none; } }
+
+/* a neve cai atrás do texto e o Noel aparece por trás da janela do programa */
+.natal .hero-grid { z-index: 2; }
+.natal .hero-visual { isolation: auto; }
+.natal-noel { z-index: 0; bottom: 100%; }
+.natal-preco { white-space: nowrap; }
+.natal .plan .natal-preco small { display: block; margin-top: 8px; }
+.natal .plan .button { min-height: 46px; padding: 0 18px; }
+@media (min-width: 681px) { .natal-tela video { width: min(383px, calc((100dvh - 20px) * 9 / 16)); } }

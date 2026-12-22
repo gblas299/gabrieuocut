@@ -30,3 +30,5 @@ YuNet (detector de rosto) - MIT, e OpenCV - Apache 2.0
 PySide6 / Qt - LGPL v3
   https://www.qt.io/qt-for-python
 curl_cffi e curl-impersonate - MIT
+
+Fonte Titan One (página de Natal): Copyright (c) 2011 Rodrigo Fuenzalida, licença SIL Open Font License 1.1 (https://openfontlicense.org).
