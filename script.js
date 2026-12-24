@@ -69,7 +69,7 @@
       title: "Detectando picos de intensidade",
       time: "SEM TRANSCRIÇÃO",
       insightTitle: "Encontre momentos sem transcrever",
-      insightText: "A busca usa a intensidade do áudio, sem transcrever o vídeo. Depois, legenda, capa e título podem ser gerados apenas para os cortes que você escolher.",
+      insightText: "A busca usa a intensidade do áudio, sem transcrever o vídeo. Depois, legenda e título podem ser gerados apenas para os cortes que você escolher.",
       bottom: "SEM TRANSCRIÇÃO INICIAL",
       className: "audio-mode"
     }
